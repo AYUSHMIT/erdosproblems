@@ -12,6 +12,12 @@ The table below is auto-generated from the YAML file [data/problems.yaml](data/p
 For further discussion of this project, see [this blog post](https://terrytao.wordpress.com/2025/08/31/a-crowdsourced-project-to-link-up-erdosproblems-com-to-the-oeis/) (from Sep 1, 2025).
 
 Several of the problems have received assistance from various AI tools.  A list of such assistance [can be found here](https://github.com/teorth/erdosproblems/wiki/AI-contributions-to-Erd%C5%91s-problems).
+
+## Repository Meta-Analysis
+
+A comprehensive structural analysis of this research coordination artifact is available:
+- **[Meta-Analysis Report](docs/META_ANALYSIS.md)** - Analysis of central/peripheral problems, dependency clusters, epistemic bottlenecks, and research patterns
+- **[Re-organization Proposal](docs/REORGANIZATION_PROPOSAL.md)** - Concrete recommendations for improving research coordination capabilities
 ## Progress
 
 <picture>
