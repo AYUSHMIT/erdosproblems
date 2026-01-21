@@ -13,11 +13,11 @@ For further discussion of this project, see [this blog post](https://terrytao.wo
 
 Several of the problems have received assistance from various AI tools.  A list of such assistance [can be found here](https://github.com/teorth/erdosproblems/wiki/AI-contributions-to-Erd%C5%91s-problems).
 
-## Repository Meta-Analysis
+## Repository Structure Analysis
 
-A comprehensive structural analysis of this research coordination artifact is available:
-- **[Meta-Analysis Report](docs/META_ANALYSIS.md)** - Analysis of central/peripheral problems, dependency clusters, epistemic bottlenecks, and research patterns
-- **[Re-organization Proposal](docs/REORGANIZATION_PROPOSAL.md)** - Concrete recommendations for improving research coordination capabilities
+Structural analysis documents are available:
+- **[Research Map](docs/RESEARCH_MAP.md)** - Descriptive analysis of problem distribution patterns, tag co-occurrence, and current status characteristics
+- **[Possible Structure Enhancements](docs/REORGANIZATION_PROPOSAL.md)** - Suggestions for potential repository structure improvements
 ## Progress
 
 <picture>
