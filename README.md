@@ -12,6 +12,12 @@ The table below is auto-generated from the YAML file [data/problems.yaml](data/p
 For further discussion of this project, see [this blog post](https://terrytao.wordpress.com/2025/08/31/a-crowdsourced-project-to-link-up-erdosproblems-com-to-the-oeis/) (from Sep 1, 2025).
 
 Several of the problems have received assistance from various AI tools.  A list of such assistance [can be found here](https://github.com/teorth/erdosproblems/wiki/AI-contributions-to-Erd%C5%91s-problems).
+
+## Repository Structure Analysis
+
+Structural analysis documents are available:
+- **[Research Map](docs/RESEARCH_MAP.md)** - Descriptive analysis of problem distribution patterns, tag co-occurrence, and current status characteristics
+- **[Possible Structure Enhancements](docs/REORGANIZATION_PROPOSAL.md)** - Suggestions for potential repository structure improvements
 ## Progress
 
 <picture>
